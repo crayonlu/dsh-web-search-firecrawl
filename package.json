@@ -1,0 +1,50 @@
+{
+  "name": "@crayonlu/dsh-web-search-firecrawl",
+  "version": "0.1.0",
+  "description": "Firecrawl-backed web search provider for the DeepSeek Harness web capability seam (ctx.web)",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./provider": "./src/provider.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "search",
+    "web-search",
+    "firecrawl"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crayonlu/dsh-web-search-firecrawl.git"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.1",
+    "@deepseek-ai/dsh-credentials": ">=0.1.0-rc.6",
+    "@deepseek-ai/dsh-launch-environment": ">=0.1.0-rc.6",
+    "@deepseek-ai/dsh-web": ">=0.1.0-rc.6",
+    "@deepseek-ai/schemastery": ">=3.18.1"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.0.1",
+    "@deepseek-ai/dsh-credentials": "0.1.0-rc.6",
+    "@deepseek-ai/dsh-launch-environment": "0.1.0-rc.6",
+    "@deepseek-ai/dsh-web": "0.1.0-rc.6",
+    "@deepseek-ai/schemastery": "3.18.1"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
